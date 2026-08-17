@@ -1,0 +1,133 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 90,
+    "height": 130
+  },
+  "durationMs": 600,
+  "fps": 30,
+  "loop": true,
+  "emitters": [
+    {
+      "name": "plume",
+      "shape": "edge",
+      "position": [
+        45.0,
+        90.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 1.0,
+        "size": [
+          12.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "rate",
+        "rate": 60.0
+      },
+      "lifetimeMs": 420.0,
+      "lifetimeSpread": 120.0,
+      "speed": 220.0,
+      "speedSpread": 60.0,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "coneAngle": 16.0,
+      "forces": {},
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 1.3,
+          "to": 0.3
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 0.95,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#fff2d6",
+            "at": 0.0
+          },
+          {
+            "color": "#ffd23a",
+            "at": 0.3
+          },
+          {
+            "color": "#ffa63a",
+            "at": 0.7
+          },
+          {
+            "color": "#7a1e0c",
+            "at": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "sparks",
+      "shape": "point",
+      "position": [
+        45.0,
+        88.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 1.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "rate",
+        "rate": 22.0
+      },
+      "lifetimeMs": 520.0,
+      "lifetimeSpread": 0.0,
+      "speed": 300.0,
+      "speedSpread": 120.0,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "coneAngle": 40.0,
+      "forces": {},
+      "particle": {
+        "sizeCurve": {
+          "interp": "linear",
+          "from": 0.7,
+          "to": 0.1
+        },
+        "opacityCurve": {
+          "interp": "linear",
+          "from": 1.0,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#ffd23a",
+            "at": 0.0
+          },
+          {
+            "color": "#ff8a3a",
+            "at": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "forces": {
+    "gravity": 120.0,
+    "drag": 0.7
+  },
+  "subEmitters": []
+}

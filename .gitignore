@@ -13,3 +13,9 @@ playwright-report/
 
 # Logs.
 *.log
+
+# Asset-generation and validation scratch (not part of the build).
+tools/.scratch/
+tools/.*.png
+tools/.*.html
+tools/.*.webm
